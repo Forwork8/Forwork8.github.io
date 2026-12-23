@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Story & Books — Adil Shamim</title>
     <meta name="description"
-        content="The personal story of Adil Shamim — AI/ML engineer and founder of ReWoo, CTO at FinAI8, and Student Researcher at ELITE Research Lab.">
+        content="The personal story of Adil Shamim — AI/ML engineer and founder of ReWoo, AI Engineer at FinAI, and former Student Researcher at ELITE Research Lab.">
     <meta name="author" content="Adil Shamim">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
@@ -34,10 +34,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Main site styles (colors, fonts, navbar, footer, etc.) -->
-    <link rel="stylesheet" href="assets/css/styles.css">
-
-    <!-- Chatbot widget styles -->
-    <link rel="stylesheet" href="assets/css/chatbot.css">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261223-9">
 
     <!-- Favicon -->
     <link rel="icon" href="assets/images/Adil.jpeg" type="image/jpeg">
@@ -843,23 +840,32 @@
             <a href="index.html" class="nav-logo">AdilShamim.</a>
 
             <div class="nav-right">
-                <!-- Primary navigation links -->
-                <ul class="nav-menu" id="primary-menu" aria-label="Primary">
-                    <li><a href="index.html#home" class="nav-link">Home</a></li>
-                    <li><a href="index.html#experience" class="nav-link">Experience</a></li>
-                    <li><a href="index.html#projects" class="nav-link">Projects</a></li>
-                    <li><a href="index.html#writing" class="nav-link">Writing</a></li>
-                    <li><a href="index.html#research" class="nav-link">Research</a></li>
-                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
-                    <!-- "active" class highlights the current page in the nav -->
-                    <li><a href="My_Story.html" class="nav-link active">My Story</a></li>
-                    <li><a href="assets/docs/AdilShamim_AI_Engineer_Resume.pdf" class="nav-link" target="_blank" rel="noopener noreferrer">Resume</a></li>
-                </ul>
-
                 <!-- Light / dark mode toggle button -->
                 <button id="theme-toggle" class="theme-btn" aria-label="Switch to dark mode" aria-pressed="false">
                     <i class="fas fa-moon"></i>
                 </button>
+
+                <!-- Primary navigation links -->
+                <ul class="nav-menu" id="primary-menu" aria-label="Primary">
+                    <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                    <li><a href="index.html#research" class="nav-link">Research</a></li>
+                    <li><a href="index.html#writing" class="nav-link">Writing</a></li>
+                    <li><a href="assets/docs/AdilShamim_AI_Engineer_Resume.pdf" class="nav-link" target="_blank" rel="noopener noreferrer">Resume</a></li>
+                    <!-- "active" class highlights the current page in the nav -->
+                    <li><a href="My_Story.html" class="nav-link active">My Story</a></li>
+                    <li class="nav-more">
+                        <button type="button" class="nav-link nav-more-toggle" id="nav-more-toggle"
+                            aria-expanded="false" aria-controls="nav-more-menu" aria-haspopup="true">
+                            More <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <ul id="nav-more-menu" class="nav-more-menu" role="menu" aria-label="More pages and sections">
+                            <li role="none"><a href="index.html#home" class="nav-link nav-dropdown-link" role="menuitem">Home</a></li>
+                            <li role="none"><a href="index.html#experience" class="nav-link nav-dropdown-link" role="menuitem">Experience</a></li>
+                            <li role="none"><a href="index.html#education" class="nav-link nav-dropdown-link" role="menuitem">Education</a></li>
+                            <li role="none"><a href="index.html#contact" class="nav-link nav-dropdown-link" role="menuitem">Contact</a></li>
+                        </ul>
+                    </li>
+                </ul>
 
                 <!-- Hamburger menu (visible only on mobile) -->
                 <button class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation menu"
@@ -913,11 +919,11 @@
 
                         <p>In grade ten, I found something I loved: writing. I started with a short story, then began writing blog posts.</p>
 
-                        <p>After high school, I took a less conventional path. I entered grade eleven and also enrolled in a four-year Computer Science program. Looking back, I understand why that decision might have seemed unwise. But it changed the direction of my life, and I’m grateful to my younger self for taking that chance.</p>
+                        <p>After completing SSC in 2022, I enrolled in higher secondary school and a four-year Diploma in Engineering, Computer Science &amp; Technology. I completed my HSC in humanities in 2024 while continuing the diploma. It was an unconventional path, but it changed the direction of my life.</p>
 
                         <p>At the time, I knew very little about computer science. Then I bought my first computer and fell in love with it. I began learning to program and discovering that I could use this machine to solve problems.</p>
 
-                        <p>I still remember taking Harvard’s CS50 online. I spent much of my day studying, working through assignments, and trying to understand why my code didn’t work. Some nights, I slept only six hours because I wanted to keep going. After six months, I completed the course and earned my certificate.</p>
+                        <p>I still remember taking Harvard’s CS50 online. I spent much of my day studying, working through assignments, and trying to understand why my code didn’t work. The course took me more than six months. I completed the assignments and earned the certificate. Debugging my own programs taught me how much patience good engineering requires.</p>
 
                         <p>As I learned more, I became curious about a different question: how could machines learn?</p>
 
@@ -925,17 +931,18 @@
 
                         <p>Eventually, I wanted to do more than complete courses. I wanted to build something of my own.</p>
 
-                        <p>That became <a href="https://www.toolly.tech/" target="_blank" rel="noopener">Toolly</a>, a website bringing AI tools, platforms, and learning resources together in one place. It grew to around 4,000 monthly visitors and is now open source.</p>
+                        <p>That became <a href="https://www.toolly.tech/" target="_blank" rel="noopener">Toolly</a>, a website bringing AI tools, platforms, and learning resources together in one place. I built and maintained it myself, and eventually made it open source.</p>
 
                         <p>Building it helped me discover how much I enjoy the whole process: understanding a problem, making a product, talking with customers, and trying to sell what I’ve built.</p>
 
-                        <p>Today, I’m building <a href="https://rewoo.tech/" target="_blank" rel="noopener">ReWoo</a>, leading product development as CTO at <a href="https://finai8.com/" target="_blank" rel="noopener">FinAI8</a>, and working as a Student Researcher at <a href="https://elitelab.ai/" target="_blank" rel="noopener">ELITE Research Lab</a>.</p>
+                        <p>Today, I’m building <a href="https://rewoo.tech/" target="_blank" rel="noopener">ReWoo</a>, working as an AI Engineer at <a href="https://finai8.com/" target="_blank" rel="noopener">FinAI</a>. I also contributed to research at <a href="https://elitelab.ai/" target="_blank" rel="noopener">ELITE Research Lab</a> from September to December 2026.</p>
+                        <p>Research has changed how I approach engineering. I now spend more time asking what a measurement actually tells us, where the evidence is incomplete, and how an experiment could be reproduced. I write about these questions through my <a href="index.html#research">research</a> and <a href="index.html#projects">engineering projects</a>.</p>
 
                         <p>There’s another part of my life that matters just as much: reading.</p>
 
                         <p>I read whatever catches my curiosity—fiction, science, technology, philosophy, world classics, and literature from different places. I don’t like limiting myself to one subject.</p>
 
-                        <p>For a long time, books were my closest friends. I spent hours with them, finding ideas and perspectives I might never have encountered otherwise. Books make for great friends.</p>
+                        <p>For a long time, books were my closest friends. I spent hours with them, finding ideas and perspectives I might never have encountered otherwise.</p>
 
                         <p>Writing gives me a place to think about what I’ve read, what I’m learning, and what I’m trying to build.</p>
 
@@ -943,10 +950,10 @@
 
                         <p>When I do deep work, I listen to music to stay focused. You can check out my playlists on my <a href="https://open.spotify.com/user/31tes3nwdkr5ueeoouuvlhk2bqlm?si=d6b542971edc4a27" target="_blank" rel="noopener">Spotify account</a>.</p>
 
-                        <p class="story-closing">I spent a lot of time reading. My only real friends were books. Books make for great friends.</p>
+                        <p class="story-closing">I’m still learning. I want to understand how intelligent systems work and build technology that makes a real difference for people.</p>
 
                         <div class="story-books-cta">
-                            <p>Here is the document where I’ll keep track of all the books I’ve read!</p>
+                            <p>Here are my reading notes and the books I’m working through.</p>
                             <a href="books/all-books.html" class="story-books-btn">Open &rarr;</a>
                         </div>
                     </div><!-- end .story-essay -->
@@ -1159,7 +1166,7 @@
     </footer>
 
     <!-- Shared JS: navbar, theme toggle, reveal animations, year, smooth scroll -->
-    <script src="assets/js/script.js" defer></script>
+    <script src="assets/js/script.js?v=20261223-2" defer></script>
 
 
     <script>
